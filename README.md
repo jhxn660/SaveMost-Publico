@@ -13,7 +13,6 @@
   <a href="https://github.com/jhxn660/SaveMost-Publico/releases/latest/download/app-release.apk"><strong>Descargar SaveMost v0.1.0 (APK)</strong></a>
   ·
   <a href="https://github.com/jhxn660/SaveMost-Publico/releases/latest">GitHub Releases</a>
-
   ·
   <a href="INSTALACION.md">Guía de instalación</a>
   ·
