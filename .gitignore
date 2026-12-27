@@ -1,0 +1,31 @@
+# No incluir instaladores ni artefactos compilados en el árbol Git (van en GitHub Releases)
+*.apk
+*.aab
+
+# Secretos, claves, certificados y respaldos privados
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+.env
+.env.*
+local.properties
+
+# Bases de datos, respaldos cifrados y modelos IA
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.finbk
+*.gguf
+*.litertlm
+
+# Logs y archivos temporales del sistema
+*.log
+adb_*
+.DS_Store
+Thumbs.db

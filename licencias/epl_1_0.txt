@@ -1,0 +1,4 @@
+Eclipse Public License - v 1.0 (EPL-1.0)
+JUnit 4 is used strictly for automated unit tests during compilation and is
+NOT packaged inside the distributed Android APK or AAB.
+Official full text: https://www.eclipse.org/legal/epl-v10.html

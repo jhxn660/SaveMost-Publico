@@ -1,0 +1,6 @@
+LibTomCrypt is public domain / dual-licensed under The Unlicense (and legacy WTFPL).
+No copyright is claimed over LibTomCrypt; it may be freely used, modified, and
+distributed for any purpose.
+
+Default cryptographic provider embedded inside sqlcipher-android 4.14.0 Community Edition.
+Official repository: https://github.com/libtom/libtomcrypt
