@@ -34,7 +34,7 @@
 
 **Todavía no hay un instalador APK firmado disponible para descargar.** La primera descarga oficial de SaveMost para Android se publicará mediante **GitHub Releases** una vez concluyan la firma de producción y la validación física final:
 
-- **Página oficial de Releases (sin archivos publicados aún):** <https://github.com/jhxn660/SaveMost-Descargas/releases>
+- **Página oficial de Releases (sin archivos publicados aún):** <https://github.com/jhxn660/SaveMost-Publico/releases>
 - **Historial y estado de versiones:** [HISTORIAL_VERSIONES.md](HISTORIAL_VERSIONES.md)
 
 > **Recomendación de seguridad:** cuando la primera versión esté disponible, descarga SaveMost **únicamente** desde la sección **Releases** de este repositorio y verifica el código **SHA-256** publicado junto al archivo APK antes de instalarlo. Nunca descargues instaladores `Debug`, APK sin firma ni archivos AAB desde enlaces de terceros.
