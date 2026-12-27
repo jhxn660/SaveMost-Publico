@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jhxn660/SaveMost-Public/releases"><strong>Próximas descargas (Releases)</strong></a>
+  <a href="https://github.com/jhxn660/SaveMost-Publico/releases"><strong>Próximas descargas (Releases)</strong></a>
   ·
   <a href="INSTALACION.md">Guía de instalación</a>
   ·
