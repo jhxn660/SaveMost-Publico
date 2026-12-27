@@ -9,7 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jhxn660/SaveMost-Publico/releases"><strong>Próximas descargas (Releases)</strong></a>
+
+  <a href="https://github.com/jhxn660/SaveMost-Publico/releases/latest/download/app-release.apk"><strong>Descargar SaveMost v0.1.0 (APK)</strong></a>
+  ·
+  <a href="https://github.com/jhxn660/SaveMost-Publico/releases/latest">GitHub Releases</a>
+
   ·
   <a href="INSTALACION.md">Guía de instalación</a>
   ·
@@ -20,9 +24,9 @@
 
 ---
 
-> **Estado actual de publicación:** **Portal oficial de presentación y descargas en preparación (`0.1.0`).**
+> **Estado actual de publicación:** **SaveMost `v0.1.0` ya está disponible oficialmente en GitHub Releases (27 de diciembre de 2026).**
 > - **Código fuente:** privado (no se distribuye en este repositorio).
-> - **Primera versión firmada (APK):** **pendiente** de configuración de firma de producción y validación física final. No se publican APK `Debug` ni APK `Release` sin firma.
+> - **Instalador oficial (APK firmado):** disponible en [GitHub Releases](https://github.com/jhxn660/SaveMost-Publico/releases/latest) (`app-release.apk`).
 > - **Google Play:** SaveMost **no** está publicada ni aprobada en Google Play.
 > - **Licencia:** **Todos los derechos reservados.** SaveMost **no** es software *Open Source* ni concede derechos generales de copia, modificación o redistribución.
 >
@@ -30,14 +34,17 @@
 
 ---
 
-## Descarga oficial (próximamente)
+## Descarga oficial
 
-**Todavía no hay un instalador APK firmado disponible para descargar.** La primera descarga oficial de SaveMost para Android se publicará mediante **GitHub Releases** una vez concluyan la firma de producción y la validación física final:
+La primera versión oficial de **SaveMost (`v0.1.0`)** para Android ya está publicada en **GitHub Releases**:
 
-- **Página oficial de Releases (sin archivos publicados aún):** <https://github.com/jhxn660/SaveMost-Publico/releases>
-- **Historial y estado de versiones:** [HISTORIAL_VERSIONES.md](HISTORIAL_VERSIONES.md)
+- **Descarga directa (`app-release.apk`):** <https://github.com/jhxn660/SaveMost-Publico/releases/latest/download/app-release.apk>
+- **Publicación oficial (Releases):** <https://github.com/jhxn660/SaveMost-Publico/releases/latest>
+- **Versión:** `v0.1.0` · **Fecha de publicación:** 27 de diciembre de 2026
+- **SHA-256 (`app-release.apk`):** `82DDCB3F18A03F7F5A072A6FC2DA3FACA876AA0C40709E4A043BF1137E0BB3B0`
+- **Historial y notas de versiones:** [HISTORIAL_VERSIONES.md](HISTORIAL_VERSIONES.md)
 
-> **Recomendación de seguridad:** cuando la primera versión esté disponible, descarga SaveMost **únicamente** desde la sección **Releases** de este repositorio y verifica el código **SHA-256** publicado junto al archivo APK antes de instalarlo. Nunca descargues instaladores `Debug`, APK sin firma ni archivos AAB desde enlaces de terceros.
+> **Recomendación de seguridad:** descarga SaveMost **únicamente** desde la sección **Releases** de este repositorio y verifica el código **SHA-256** publicado junto al archivo APK antes de instalarlo. Nunca descargues instaladores `Debug`, APK sin firma ni archivos AAB desde enlaces de terceros.
 
 ---
 

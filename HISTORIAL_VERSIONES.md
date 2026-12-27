@@ -1,16 +1,17 @@
 # Historial de versiones — SaveMost
 
-Aquí se documentarán únicamente las versiones oficiales firmadas y publicadas en **GitHub Releases**:
-<https://github.com/jhxn660/SaveMost-Descargas/releases>
+Aquí se documentan las versiones oficiales firmadas y publicadas en **GitHub Releases**:
+<https://github.com/jhxn660/SaveMost-Publico/releases/latest>
 
 ---
 
-## Próxima primera versión pública — `0.1.0` *(pendiente de firma y publicación)*
+## Versión `v0.1.0` — Publicada *(primera versión oficial)*
 
-- **Estado:** **sin APK firmado publicado todavía.**
-- **Fecha de publicación:** `[PENDIENTE: definir al publicar la primera Release firmada]`
-- **Instalador APK:** `[PENDIENTE: adjuntar en GitHub Releases únicamente cuando esté firmado con clave de producción]`
-- **SHA-256:** `[PENDIENTE: calcular sobre el APK final firmado]`
+- **Estado:** **publicada (APK firmado disponible).**
+- **Fecha de publicación:** 27/12/2026
+- **Publicación oficial:** <https://github.com/jhxn660/SaveMost-Publico/releases/latest>
+- **Instalador APK:** [`app-release.apk`](https://github.com/jhxn660/SaveMost-Publico/releases/latest/download/app-release.apk)
+- **SHA-256:** `82DDCB3F18A03F7F5A072A6FC2DA3FACA876AA0C40709E4A043BF1137E0BB3B0`
 - **Requisitos:** Android 12 (API 31) o superior · `arm64-v8a` recomendado.
 
 ### Características incluidas en `0.1.0`

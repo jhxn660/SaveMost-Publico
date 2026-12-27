@@ -12,7 +12,7 @@
 
 ## Cómo reportar un problema
 
-- **Errores generales o sugerencias:** abre una incidencia en la pestaña *Issues* de `jhxn660/SaveMost-Descargas` (cuando el repositorio sea creado) describiendo tu versión de SaveMost, versión de Android y modelo de teléfono (**sin número de serie**).
+- **Errores generales o sugerencias:** abre una incidencia en la pestaña *Issues* de [`jhxn660/SaveMost-Publico`](https://github.com/jhxn660/SaveMost-Publico/issues) describiendo tu versión de SaveMost, versión de Android y modelo de teléfono (**sin número de serie**).
 - **Vulnerabilidades de seguridad:** **no** las publiques en una incidencia abierta. Revisa [SEGURIDAD.md](SEGURIDAD.md).
 
 ## Advertencia de privacidad

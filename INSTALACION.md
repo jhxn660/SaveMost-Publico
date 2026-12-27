@@ -7,8 +7,9 @@ Esta guía explica cómo instalar y actualizar **SaveMost** en tu teléfono Andr
 ## 1. Requisitos previos
 
 - Teléfono o tableta con **Android 12 o superior** (`minSdk = 31`).
-- Descargar el archivo **APK oficial firmado** únicamente desde la sección **Releases** cuando esté publicado *(todavía no hay una versión firmada disponible)*:
-  <https://github.com/jhxn660/SaveMost-Descargas/releases>
+- Descargar el archivo **APK oficial firmado** (`app-release.apk`) únicamente desde **GitHub Releases**:
+  - Publicación oficial: <https://github.com/jhxn660/SaveMost-Publico/releases/latest>
+  - Descarga directa (`v0.1.0`): <https://github.com/jhxn660/SaveMost-Publico/releases/latest/download/app-release.apk>
 
 > **Importante:** instala únicamente archivos `.apk` firmados publicados en *Releases*. **No** utilices compilaciones `Debug`, archivos `Release` sin firma ni archivos `.aab` como instalador directo.
 
@@ -46,7 +47,7 @@ Si el código no coincide exactamente, **no instales el archivo** y bórralo de 
 ## 4. Actualizar SaveMost sin perder tus datos
 
 1. **Recomendación preventiva:** antes de actualizar, crea una copia de seguridad cifrada **`.finbk`** desde **`Configuración → Copias de seguridad`**.
-2. Descarga el nuevo archivo `.apk` firmado desde <https://github.com/jhxn660/SaveMost-Descargas/releases>.
+2. Descarga el nuevo archivo `.apk` firmado desde <https://github.com/jhxn660/SaveMost-Publico/releases/latest>.
 3. Verifica su código **SHA-256**.
 4. Ábrelo y selecciona **Actualizar / Instalar** **sin desinstalar la versión anterior**.
 5. SaveMost conservará tu base de datos cifrada, tu historial de movimientos, tus cuentas y tus preferencias de apariencia.

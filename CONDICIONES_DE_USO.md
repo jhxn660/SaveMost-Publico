@@ -14,9 +14,9 @@
 
 ## 1. Objeto y naturaleza del servicio
 
-Este repositorio (`SaveMost-Descargas`) sirve exclusivamente como página pública de presentación, documentación y descarga oficial de los instaladores **APK firmados** de **SaveMost** para Android.
+Este repositorio (`SaveMost-Publico`) sirve exclusivamente como página pública de presentación, documentación y descarga oficial de los instaladores **APK firmados** de **SaveMost** para Android.
 
-SaveMost es una herramienta personal de organización financiera *local-first*. En su estado actual (`0.1.0`) continúa en etapa de desarrollo y validación previa a lanzamiento comercial.
+SaveMost es una herramienta personal de organización financiera *local-first*. Su primera versión pública (`v0.1.0`, publicada el 27 de diciembre de 2026) está disponible en [GitHub Releases](https://github.com/jhxn660/SaveMost-Publico/releases/latest) y **no** constituye un producto comercial ni cuenta con certificaciones jurídicas.
 
 ---
 
@@ -57,4 +57,4 @@ En su versión actual de desarrollo, el software se ofrece **"tal cual"**, sin g
 
 ## 6. Actualizaciones
 
-Estas condiciones podrán revisarse y completarse con asesoría legal antes de la publicación oficial del primer instalador firmado o de un eventual lanzamiento en Google Play.
+Estas condiciones podrán revisarse y completarse con asesoría legal en futuras actualizaciones de la aplicación o ante un eventual lanzamiento en Google Play.

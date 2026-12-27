@@ -20,7 +20,7 @@ SaveMost está diseñada para proteger tu información financiera de manera loca
 
 **Por favor NO publiques fallos de seguridad en incidencias públicas.**
 
-- **Canal privado preferido:** *GitHub Private Vulnerability Reporting* (`Security → Advisories → Report a vulnerability`) una vez habilitado en `SaveMost-Descargas`.
+- **Canal privado preferido:** *GitHub Private Vulnerability Reporting* (`Security → Advisories → Report a vulnerability`) en el repositorio [`jhxn660/SaveMost-Publico`](https://github.com/jhxn660/SaveMost-Publico) una vez habilitado.
 - **Correo privado de seguridad:** `[PENDIENTE: correo privado de seguridad del propietario]`
 
 Incluye la versión de SaveMost afectada, versión de Android, pasos para reproducir con **datos ficticios** y una descripción del posible impacto.
